@@ -594,9 +594,9 @@
     fast-glob "3.3.1"
 
 "@next/mdx@^16.0.0":
-  version "16.4.6"
-  resolved "https://registry.yarnpkg.com/@next/mdx/-/mdx-16.4.6.tgz#ba4ace84c7d8e1b5f1f94a892aec89f0effe9765"
-  integrity sha512-WELJwv8gAoBZMYN2z3tUh9984srudBaW3H2uha78aE4JB6NmDkasbH1MredTRb3xSIzNL4tuvEODUR/F+8wdCQ==
+  version "16.5.3"
+  resolved "https://registry.yarnpkg.com/@next/mdx/-/mdx-16.5.3.tgz#1efd51498942dd5200adb17127212a03e6c947e0"
+  integrity sha512-7jJmJsKDKh7h8GGpIE3Fi6MVOSG63qm7QWGNgEa+wNlF/I0jhkzdJ7fJQ3JClyx1+XICv8wbudFHwordl2RTYg==
   dependencies:
     source-map "^0.7.0"
 
